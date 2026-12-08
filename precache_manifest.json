@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "url": "assets/AssetManifest.bin.c820842b.json",
+      "hash": "c820842b",
+      "size": 322,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/AssetManifest.eb087103.bin",
+      "hash": "eb087103",
+      "size": 240,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/FontManifest.cf1c4fc9.json",
+      "hash": "cf1c4fc9",
+      "size": 226,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/NOTICES.80e05257",
+      "hash": "80e05257",
+      "size": 1426615,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/fonts/MaterialIcons-Regular.8f1097c3.otf",
+      "hash": "8f1097c3",
+      "size": 5564,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/cupertino_icons/assets/CupertinoIcons.9d8d1c5e.ttf",
+      "hash": "9d8d1c5e",
+      "size": 844,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/material_ui/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/stretch_effect.ab412f07.frag",
+      "hash": "ab412f07",
+      "size": 6737,
+      "urlHashed": true
+    },
+    {
+      "url": "favicon.png",
+      "hash": "7ab2525f",
+      "size": 917,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter.js",
+      "hash": "d2e7708f",
+      "size": 13169,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter_bootstrap.js",
+      "hash": "3c340905",
+      "size": 14582,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-192.png",
+      "hash": "3dce9907",
+      "size": 5292,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-512.png",
+      "hash": "baccb205",
+      "size": 8252,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-192.png",
+      "hash": "d2c842e2",
+      "size": 5594,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-512.png",
+      "hash": "6aee06cd",
+      "size": 20998,
+      "urlHashed": false
+    },
+    {
+      "url": "index.html",
+      "hash": "2f9a9d77",
+      "size": 2124,
+      "urlHashed": false
+    },
+    {
+      "url": "main.dart.0607275b.js",
+      "hash": "0607275b",
+      "size": 4068877,
+      "urlHashed": true
+    },
+    {
+      "url": "manifest.json",
+      "hash": "d9643eef",
+      "size": 926,
+      "urlHashed": false
+    },
+    {
+      "url": "version.json",
+      "hash": "33c25098",
+      "size": 100,
+      "urlHashed": false
+    }
+  ]
+}
